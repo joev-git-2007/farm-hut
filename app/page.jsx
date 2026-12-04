@@ -1,5 +1,6 @@
 import "./underwater.css";
 import Underwater from "../components/Underwater";
+import Splash from "../components/splash";
 import HeroVideo from "../components/HeroVideo";
 import FeedPreview from "../components/FeedPreview";
 import { BRAND, STOCK, CYCLE } from "../lib/data";
@@ -18,6 +19,7 @@ export default function Home() {
 
   return (
     <>
+      <Splash logo={BRAND.logo} />
       <header className="nav">
         <a href="#top" className="brand">{BRAND.logo ? <img src={BRAND.logo} alt="" /> : null}{BRAND.name}</a>
         <nav>

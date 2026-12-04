@@ -1,0 +1,12 @@
+.splash{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 45%,#23262D,#121316 70%);animation:splashBg 3.4s linear forwards}
+.splash img{width:min(46vw,240px);aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 0 70px rgba(208,30,138,.35);animation:splashLogo 3.4s linear forwards;will-change:transform,opacity}
+@keyframes splashBg{0%,62%{opacity:1;visibility:visible}100%{opacity:0;visibility:hidden}}
+@keyframes splashLogo{
+  0%{opacity:0;transform:scale(.6);animation-timing-function:cubic-bezier(.2,.8,.2,1)}
+  22%{opacity:1;transform:scale(1)}
+  58%{opacity:1;transform:scale(1.05);animation-timing-function:cubic-bezier(.65,0,.95,.5)}
+  90%{opacity:1}
+  100%{opacity:0;transform:scale(24)}
+}
+@keyframes splashFade{0%{opacity:0}25%,70%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.splash img{animation-name:splashFade}}
