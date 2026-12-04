@@ -1,0 +1,22 @@
+.uw{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;color:#fff}
+.hero>*:not(.uw):not(.waves),.dark>*:not(.uw){position:relative;z-index:1}
+.hero .waves{z-index:2}
+.dark{position:relative;overflow:hidden}
+.rays{position:absolute;inset:-20% -10% auto;height:130%;background:repeating-linear-gradient(105deg,transparent 0 70px,rgba(255,255,255,.07) 100px,transparent 150px);-webkit-mask-image:linear-gradient(180deg,#000,transparent 75%);mask-image:linear-gradient(180deg,#000,transparent 75%);animation:rays 16s ease-in-out infinite alternate}
+.rays.r2{background:repeating-linear-gradient(98deg,transparent 0 110px,rgba(208,30,138,.06) 150px,transparent 220px);animation-duration:23s;animation-direction:alternate-reverse}
+@keyframes rays{from{transform:translateX(-5%);opacity:.5}to{transform:translateX(5%);opacity:1}}
+.swimmer{position:absolute;left:0;animation:swim var(--d) linear infinite}
+.swimmer.rtl{animation-name:swimback}
+.bob{animation:bob 6s ease-in-out infinite}
+@keyframes swim{from{transform:translateX(-12vw)}to{transform:translateX(112vw)}}
+@keyframes swimback{from{transform:translateX(112vw)}to{transform:translateX(-12vw)}}
+@keyframes bob{50%{translate:0 -14px}}
+.bub{position:absolute;bottom:-30px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.4),rgba(255,255,255,.04) 62%);animation:rise var(--d) linear infinite}
+@keyframes rise{0%{transform:translate(0,0);opacity:0}10%{opacity:1}90%{opacity:.6}100%{transform:translate(var(--x),-95vh);opacity:0}}
+.weed{position:absolute;left:0;bottom:0;width:100%;height:150px}
+.weed path{fill:none;stroke:#2FB344;stroke-width:9;stroke-linecap:round;opacity:.7;transform-origin:50% 100%;transform-box:fill-box;animation:sway 5s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+.item img,.grid img{transition:transform .5s ease}
+.item:hover img{transform:scale(1.03)}
+.item{overflow:visible}
+@media(prefers-reduced-motion:reduce){.rays,.swimmer,.bob,.bub,.weed path{animation:none}.bub{opacity:.5;bottom:20%}}
