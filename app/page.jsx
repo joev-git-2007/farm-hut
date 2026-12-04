@@ -1,6 +1,6 @@
 import "./underwater.css";
 import Underwater from "../components/Underwater";
-import Splash from "../components/splash";
+import Splash from "../components/Splash";
 import HeroVideo from "../components/HeroVideo";
 import FeedPreview from "../components/FeedPreview";
 import { BRAND, STOCK, CYCLE } from "../lib/data";
